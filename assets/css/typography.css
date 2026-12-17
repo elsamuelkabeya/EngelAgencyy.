@@ -1,0 +1,28 @@
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Inter:wght@400;500;600;700&display=swap');
+
+h1, .h1 { font-family: var(--font-display); font-size: clamp(2.5rem, 6vw, var(--fs-5xl)); line-height: var(--lh-tight); font-weight: var(--fw-semibold); letter-spacing: var(--ls-tight); }
+
+h2, .h2 { font-family: var(--font-display); font-size: clamp(2rem, 4.5vw, var(--fs-3xl)); line-height: var(--lh-snug); font-weight: var(--fw-semibold); letter-spacing: var(--ls-tight); }
+
+h3, .h3 { font-family: var(--font-display); font-size: clamp(1.5rem, 3vw, var(--fs-2xl)); line-height: var(--lh-snug); font-weight: var(--fw-medium); }
+
+h4, .h4 { font-family: var(--font-body); font-size: var(--fs-lg); line-height: var(--lh-snug); font-weight: var(--fw-semibold); letter-spacing: var(--ls-tight); }
+
+.lead { font-size: clamp(1.05rem, 1.6vw, var(--fs-lg)); line-height: var(--lh-relaxed); color: var(--c-text-muted); }
+
+.eyebrow {
+  display: inline-flex; align-items: center; gap: var(--sp-3);
+  font-family: var(--font-body);
+  font-size: var(--fs-xs); font-weight: var(--fw-semibold);
+  letter-spacing: var(--ls-wider); text-transform: uppercase;
+  color: var(--c-magenta);
+}
+.eyebrow::before {
+  content: ''; width: 28px; height: 1px; background: currentColor; opacity: .6;
+}
+
+.display-xl { font-family: var(--font-display); font-size: clamp(2.75rem, 7vw, var(--fs-5xl)); line-height: var(--lh-tight); font-weight: var(--fw-semibold); letter-spacing: var(--ls-tight); }
+
+.text-muted { color: var(--c-text-muted); }
+.text-accent { color: var(--c-accent); }
+.text-balance { text-wrap: balance; }

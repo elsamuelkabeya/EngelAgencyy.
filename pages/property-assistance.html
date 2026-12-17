@@ -1,0 +1,453 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Home & Property Assistance — ENGEL AGENCY</title>
+  <link rel="stylesheet" href="../assets/css/variables.css" />
+  <link rel="stylesheet" href="../assets/css/reset.css" />
+  <link rel="stylesheet" href="../assets/css/typography.css" />
+  <link rel="stylesheet" href="../assets/css/layout.css" />
+  <link rel="stylesheet" href="../assets/css/components.css" />
+  <link rel="stylesheet" href="../assets/css/forms.css" />
+  <link rel="stylesheet" href="../assets/css/animations.css" />
+  <link rel="stylesheet" href="../assets/css/responsive.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- Header (identical to homepage — in production this becomes a PHP partial) -->
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="../index.html">
+        <span class="brand__mark" aria-hidden="true">
+          <svg width="44" height="44" viewBox="0 0 44 44" fill="none"><rect width="44" height="44" rx="8" fill="#08090D"/><path d="M14 16h16v4H18v4h10v4H18v4h12v4H14V16z" fill="#F329A7"/></svg>
+        </span>
+        <span class="brand__text"><span class="brand__name">ENGEL AGENCY</span><span class="brand__tag">Assistance · Travel · Property</span></span>
+      </a>
+      <nav class="primary-nav" aria-label="Primary">
+        <div class="nav-item"><a class="nav-link" href="../index.html" data-i18n="nav.home">Home</a></div>
+        <div class="nav-item"><a class="nav-link" href="about.html" data-i18n="nav.about">About</a></div>
+        <div class="nav-item">
+          <a class="nav-link" href="services.html" aria-haspopup="true">
+            <span data-i18n="nav.services">Services</span>
+            <svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
+          </a>
+          <div class="dropdown" role="menu">
+            <a class="dropdown__item" href="airport-assistance.html"><span class="dropdown__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17.8 19.2 16 11l3.5-3.5C21 6 21.5 4 21 3c-1-.5-3 0-4.5 1.5L13 8 4.8 6.2c-.5-.1-.9.1-1.1.5l-.3.5c-.2.5-.1 1 .3 1.3L9 12l-2 3H4l-1 1 3 2 2 3 1-1v-3l3-2 3.5 5.3c.3.4.8.5 1.3.3l.5-.2c.4-.3.6-.7.5-1.2z"/></svg></span><span><span class="dropdown__title" data-i18n="nav.airport">Airport Assistance</span></span></a>
+            <a class="dropdown__item" href="medical-assistance.html"><span class="dropdown__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"/></svg></span><span><span class="dropdown__title" data-i18n="nav.medical">Medical Assistance</span></span></a>
+            <a class="dropdown__item" href="property-assistance.html"><span class="dropdown__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m3 9 9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg></span><span><span class="dropdown__title" data-i18n="nav.property">Home &amp; Property</span></span></a>
+            <a class="dropdown__item" href="car-rental.html"><span class="dropdown__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 17h14M5 17a2 2 0 1 1-4 0 2 2 0 0 1 4 0zm14 0a2 2 0 1 1-4 0 2 2 0 0 1 4 0z"/><path d="M3 17V11l2-5h14l2 5v6"/><path d="M3 11h18"/></svg></span><span><span class="dropdown__title" data-i18n="nav.car">Car Rental</span></span></a>
+            <a class="dropdown__item" href="parcel-delivery.html"><span class="dropdown__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m7.5 4.27 9 5.15"/><path d="M21 8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16Z"/><path d="m3.3 7 8.7 5 8.7-5"/><path d="M12 22V12"/></svg></span><span><span class="dropdown__title" data-i18n="nav.parcel">Parcel Delivery</span></span></a>
+          </div>
+        </div>
+        <div class="nav-item">
+          <a class="nav-link" href="travel.html" aria-haspopup="true">
+            <span data-i18n="nav.travel">Travel &amp; Experiences</span>
+            <svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
+          </a>
+          <div class="dropdown" role="menu">
+            <a class="dropdown__item" href="travel.html"><span class="dropdown__title" data-i18n="nav.travel">Travel &amp; Tourism</span></a>
+            <a class="dropdown__item" href="kenya-experience.html"><span class="dropdown__title" data-i18n="nav.kenyaExperience">The Kenya Experience</span></a>
+            <a class="dropdown__item" href="kenya-discovery-tour.html"><span class="dropdown__title" data-i18n="nav.kenyaDiscovery">Kenya Discovery Tour</span></a>
+          </div>
+        </div>
+        <div class="nav-item"><a class="nav-link" href="contact.html" data-i18n="nav.contact">Contact</a></div>
+      </nav>
+      <div class="header-actions">
+        <div class="lang-switch" role="group" aria-label="Language">
+          <button class="lang-switch__btn is-active" data-lang="en" type="button">EN</button>
+          <button class="lang-switch__btn" data-lang="fr" type="button">FR</button>
+        </div>
+        <a href="contact.html" class="btn btn--primary btn--sm" data-i18n="nav.enquire">Enquire Now</a>
+        <button class="nav-toggle" aria-expanded="false" aria-controls="mobile-menu" aria-label="Open menu">
+          <span class="nav-toggle__box"><span></span><span></span><span></span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div class="mobile-menu" id="mobile-menu">
+    <nav class="mobile-nav" aria-label="Mobile">
+      <a class="mobile-nav__link" href="../index.html" data-i18n="nav.home">Home</a>
+      <a class="mobile-nav__link" href="about.html" data-i18n="nav.about">About</a>
+      <a class="mobile-nav__link" href="services.html" data-i18n="nav.services">Services</a>
+      <a class="mobile-nav__link" href="property-assistance.html" data-i18n="nav.property">Home &amp; Property</a>
+      <a class="mobile-nav__link" href="travel.html" data-i18n="nav.travel">Travel &amp; Experiences</a>
+      <a class="mobile-nav__link" href="contact.html" data-i18n="nav.contact">Contact</a>
+    </nav>
+  </div>
+
+  <main id="main">
+    <!-- Hero -->
+    <section class="hero hero--compact" style="min-height: 62vh;">
+      <div class="hero__media">
+        <img src="https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?w=1920&q=80" alt="Modern Nairobi apartment" />
+      </div>
+      <div class="container hero__content">
+        <span class="eyebrow hero__eyebrow">Home &amp; Property</span>
+        <h1 class="display-xl hero__title text-balance">Your next home in Nairobi starts here.</h1>
+        <p class="hero__lead">From finding the right apartment to navigating your move, ENGEL AGENCY helps make settling into Nairobi easier.</p>
+      </div>
+    </section>
+
+    <!-- Intro -->
+    <section class="section">
+      <div class="container">
+        <div class="section-head section-head--center reveal">
+          <span class="eyebrow">What We Offer</span>
+          <h2 class="text-balance">Practical property assistance — from search to settle-in.</h2>
+        </div>
+        <div class="grid grid--3">
+          <div class="feature-card reveal">
+            <div class="feature-card__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg></div>
+            <h3>Property Search</h3>
+            <p>We help you identify suitable apartments, houses and studios based on your budget, location preferences and lifestyle needs.</p>
+          </div>
+          <div class="feature-card reveal reveal-delay-1">
+            <div class="feature-card__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m3 9 9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg></div>
+            <h3>Rental Assistance</h3>
+            <p>Guidance through the rental process, from viewing coordination to understanding lease terms and neighbourhoods.</p>
+          </div>
+          <div class="feature-card reveal reveal-delay-2">
+            <div class="feature-card__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg></div>
+            <h3>Furnished &amp; Unfurnished</h3>
+            <p>Whether you need a fully furnished apartment or an unfurnished space to make your own, we help you find the right fit.</p>
+          </div>
+          <div class="feature-card reveal">
+            <div class="feature-card__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M16 3h5v5M4 20 21 3M21 16v5h-5M15 15l6 6M4 4l5 5"/></svg></div>
+            <h3>Relocation Assistance</h3>
+            <p>End-to-end support for your move, including logistics coordination and practical guidance.</p>
+          </div>
+          <div class="feature-card reveal reveal-delay-1">
+            <div class="feature-card__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M2 12h20M12 2v20"/><circle cx="12" cy="12" r="4"/></svg></div>
+            <h3>Settling-In Support</h3>
+            <p>Local orientation, essential services and neighbourhood guidance to help you feel at home from day one.</p>
+          </div>
+          <div class="feature-card reveal reveal-delay-2">
+            <div class="feature-card__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg></div>
+            <h3>Flexible Timelines</h3>
+            <p>Whether you are moving immediately or planning months ahead, we adapt to your schedule.</p>
+          </div>
+        </div>
+        <p class="form-hint text-center" style="margin-top: var(--sp-8);">All property imagery is representative. No actual listings are shown in this prototype.</p>
+      </div>
+    </section>
+
+    <!-- ============ PROPERTY ENQUIRY WIZARD ============ -->
+    <section class="section section--alt" aria-labelledby="wizard-title">
+      <div class="container">
+        <div class="section-head section-head--center reveal">
+          <span class="eyebrow">Property Enquiry</span>
+          <h2 id="wizard-title" class="text-balance">Tell us what you're looking for.</h2>
+          <p class="lead">Complete the four steps below. We will prepare a tailored property proposal.</p>
+        </div>
+
+        <div class="wizard" data-wizard="property">
+          <!-- Progress -->
+          <div class="wizard-progress" aria-hidden="true">
+            <div class="wizard-progress__bar" style="width:0%;"></div>
+            <div class="wizard-step is-active"><span class="wizard-step__dot">1</span><span class="wizard-step__label">Requirements</span></div>
+            <div class="wizard-step"><span class="wizard-step__dot">2</span><span class="wizard-step__label">Preferences</span></div>
+            <div class="wizard-step"><span class="wizard-step__dot">3</span><span class="wizard-step__label">Contact</span></div>
+            <div class="wizard-step"><span class="wizard-step__dot">4</span><span class="wizard-step__label">Review</span></div>
+          </div>
+
+          <div class="wizard-form">
+            <!-- STEP 1 -->
+            <div class="wizard-panel is-active">
+              <div class="wizard-head">
+                <h2>Property requirements</h2>
+                <p>Tell us what kind of home you are looking for.</p>
+              </div>
+
+              <div class="form-grid">
+                <div class="form-field form-field--full">
+                  <label class="form-label">Property type <span class="req">*</span></label>
+                  <div class="choice-grid">
+                    <label class="choice choice--radio"><input type="radio" name="propertyType" value="Apartment" data-validate="required" /><span class="choice__box"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg></span><span class="choice__label">Apartment</span></label>
+                    <label class="choice choice--radio"><input type="radio" name="propertyType" value="House" /><span class="choice__box"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg></span><span class="choice__label">House</span></label>
+                    <label class="choice choice--radio"><input type="radio" name="propertyType" value="Studio" /><span class="choice__box"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg></span><span class="choice__label">Studio</span></label>
+                    <label class="choice choice--radio"><input type="radio" name="propertyType" value="Bedsitter" /><span class="choice__box"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg></span><span class="choice__label">Bedsitter</span></label>
+                    <label class="choice choice--radio"><input type="radio" name="propertyType" value="Townhouse" /><span class="choice__box"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg></span><span class="choice__label">Townhouse</span></label>
+                    <label class="choice choice--radio"><input type="radio" name="propertyType" value="Other" /><span class="choice__box"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg></span><span class="choice__label">Other</span></label>
+                  </div>
+                  <span class="form-error"></span>
+                </div>
+
+                <div class="form-field form-field--full">
+                  <label class="form-label">Furnishing <span class="req">*</span></label>
+                  <div class="choice-grid">
+                    <label class="choice choice--radio"><input type="radio" name="furnishing" value="Fully furnished" data-validate="required" /><span class="choice__box"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg></span><span class="choice__label">Fully furnished</span></label>
+                    <label class="choice choice--radio"><input type="radio" name="furnishing" value="Semi-furnished" /><span class="choice__box"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg></span><span class="choice__label">Semi-furnished</span></label>
+                    <label class="choice choice--radio"><input type="radio" name="furnishing" value="Unfurnished" /><span class="choice__box"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg></span><span class="choice__label">Unfurnished</span></label>
+                    <label class="choice choice--radio"><input type="radio" name="furnishing" value="Either" /><span class="choice__box"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg></span><span class="choice__label">Either</span></label>
+                  </div>
+                  <span class="form-error"></span>
+                </div>
+
+                <div class="form-field form-field--full">
+                  <label class="form-label">Preferred locations <span class="req">*</span></label>
+                  <div class="choice-grid">
+                    <label class="choice"><input type="checkbox" name="locations" value="Westlands" data-validate="required" /><span class="choice__box"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg></span><span class="choice__label">Westlands</span></label>
+                    <label class="choice"><input type="checkbox" name="locations" value="Kilimani" /><span class="choice__box"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg></span><span class="choice__label">Kilimani</span></label>
+                    <label class="choice"><input type="checkbox" name="locations" value="Kileleshwa" /><span class="choice__box"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg></span><span class="choice__label">Kileleshwa</span></label>
+                    <label class="choice"><input type="checkbox" name="locations" value="Lavington" /><span class="choice__box"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg></span><span class="choice__label">Lavington</span></label>
+                    <label class="choice"><input type="checkbox" name="locations" value="Karen" /><span class="choice__box"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg></span><span class="choice__label">Karen</span></label>
+                    <label class="choice"><input type="checkbox" name="locations" value="Parklands" /><span class="choice__box"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg></span><span class="choice__label">Parklands</span></label>
+                    <label class="choice"><input type="checkbox" name="locations" value="Runda" /><span class="choice__box"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg></span><span class="choice__label">Runda</span></label>
+                    <label class="choice"><input type="checkbox" name="locations" value="Riverside" /><span class="choice__box"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg></span><span class="choice__label">Riverside</span></label>
+                    <label class="choice"><input type="checkbox" name="locations" value="Nairobi CBD" /><span class="choice__box"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg></span><span class="choice__label">Nairobi CBD</span></label>
+                    <label class="choice"><input type="checkbox" name="locations" value="Other / Flexible" /><span class="choice__box"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg></span><span class="choice__label">Other / Flexible</span></label>
+                  </div>
+                  <span class="form-error"></span>
+                </div>
+
+                <div class="form-field form-field--full" data-custom-location style="display:none;">
+                  <label class="form-label" for="customLocation">Please specify</label>
+                  <input class="form-input" type="text" id="customLocation" name="customLocation" placeholder="e.g. Ngong Road, Syokimau" />
+                </div>
+
+                <div class="form-field">
+                  <label class="form-label" for="budget">Monthly rental budget <span class="req">*</span></label>
+                  <select class="form-select" id="budget" name="budget" data-validate="required">
+                    <option value="">Select budget…</option>
+                    <option value="Below KES 30,000">Below KES 30,000</option>
+                    <option value="KES 30,000–50,000">KES 30,000–50,000</option>
+                    <option value="KES 50,000–100,000">KES 50,000–100,000</option>
+                    <option value="KES 100,000–150,000">KES 100,000–150,000</option>
+                    <option value="KES 150,000–200,000">KES 150,000–200,000</option>
+                    <option value="Above KES 200,000">Above KES 200,000</option>
+                    <option value="Flexible">Flexible</option>
+                  </select>
+                  <span class="form-error"></span>
+                </div>
+
+                <div class="form-field">
+                  <label class="form-label" for="moveIn">Move-in date <span class="req">*</span></label>
+                  <select class="form-select" id="moveIn" name="moveIn" data-validate="required">
+                    <option value="">Select…</option>
+                    <option value="Immediately">Immediately</option>
+                    <option value="Within one month">Within one month</option>
+                    <option value="Within three months">Within three months</option>
+                    <option value="More than three months">More than three months</option>
+                    <option value="Flexible">Flexible</option>
+                  </select>
+                  <span class="form-error"></span>
+                </div>
+
+                <div class="form-field">
+                  <label class="form-label" for="bedrooms">Bedrooms</label>
+                  <input class="form-input" type="number" id="bedrooms" name="bedrooms" min="0" max="10" placeholder="e.g. 2" />
+                </div>
+                <div class="form-field">
+                  <label class="form-label" for="bathrooms">Bathrooms</label>
+                  <input class="form-input" type="number" id="bathrooms" name="bathrooms" min="0" max="10" placeholder="e.g. 1" />
+                </div>
+                <div class="form-field">
+                  <label class="form-label" for="occupants">Number of occupants</label>
+                  <input class="form-input" type="number" id="occupants" name="occupants" min="1" max="20" placeholder="e.g. 2" />
+                </div>
+                <div class="form-field">
+                  <label class="form-label" for="duration">Rental duration</label>
+                  <select class="form-select" id="duration" name="duration">
+                    <option value="">Select…</option>
+                    <option value="1–3 months">1–3 months</option>
+                    <option value="3–6 months">3–6 months</option>
+                    <option value="6–12 months">6–12 months</option>
+                    <option value="More than 12 months">More than 12 months</option>
+                    <option value="Not yet decided">Not yet decided</option>
+                  </select>
+                </div>
+              </div>
+
+              <div class="wizard-actions">
+                <span></span>
+                <button type="button" class="btn btn--primary" data-wizard-next>Continue <svg class="btn__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></button>
+              </div>
+            </div>
+
+            <!-- STEP 2 -->
+            <div class="wizard-panel">
+              <div class="wizard-head">
+                <h2>Additional preferences</h2>
+                <p>Select any features that matter to you.</p>
+              </div>
+              <div class="form-field form-field--full">
+                <label class="form-label">Preferred features</label>
+                <div class="choice-grid">
+                  <label class="choice"><input type="checkbox" name="preferences" value="Parking" /><span class="choice__box"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg></span><span class="choice__label">Parking</span></label>
+                  <label class="choice"><input type="checkbox" name="preferences" value="Security" /><span class="choice__box"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg></span><span class="choice__label">Security</span></label>
+                  <label class="choice"><input type="checkbox" name="preferences" value="Internet" /><span class="choice__box"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg></span><span class="choice__label">Internet</span></label>
+                  <label class="choice"><input type="checkbox" name="preferences" value="Swimming pool" /><span class="choice__box"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg></span><span class="choice__label">Swimming pool</span></label>
+                  <label class="choice"><input type="checkbox" name="preferences" value="Gym" /><span class="choice__box"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg></span><span class="choice__label">Gym</span></label>
+                  <label class="choice"><input type="checkbox" name="preferences" value="Balcony" /><span class="choice__box"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg></span><span class="choice__label">Balcony</span></label>
+                  <label class="choice"><input type="checkbox" name="preferences" value="Pets" /><span class="choice__box"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg></span><span class="choice__label">Pets</span></label>
+                  <label class="choice"><input type="checkbox" name="preferences" value="Workplace proximity" /><span class="choice__box"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg></span><span class="choice__label">Workplace proximity</span></label>
+                </div>
+              </div>
+              <div class="form-field form-field--full" style="margin-top: var(--sp-6);">
+                <label class="form-label" for="additionalRequirements">Additional requirements</label>
+                <textarea class="form-textarea" id="additionalRequirements" name="additionalRequirements" placeholder="Anything else we should know about your ideal home…"></textarea>
+              </div>
+              <div class="wizard-actions">
+                <button type="button" class="btn btn--outline" data-wizard-back>Back</button>
+                <button type="button" class="btn btn--primary" data-wizard-next>Continue <svg class="btn__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></button>
+              </div>
+            </div>
+
+            <!-- STEP 3 -->
+            <div class="wizard-panel">
+              <div class="wizard-head">
+                <h2>Your contact information</h2>
+                <p>So we can prepare and share your property proposal.</p>
+              </div>
+              <div class="form-grid">
+                <div class="form-field">
+                  <label class="form-label" for="firstName">First name <span class="req">*</span></label>
+                  <input class="form-input" type="text" id="firstName" name="firstName" data-validate="required" autocomplete="given-name" />
+                  <span class="form-error"></span>
+                </div>
+                <div class="form-field">
+                  <label class="form-label" for="lastName">Last name <span class="req">*</span></label>
+                  <input class="form-input" type="text" id="lastName" name="lastName" data-validate="required" autocomplete="family-name" />
+                  <span class="form-error"></span>
+                </div>
+                <div class="form-field">
+                  <label class="form-label" for="email">Email <span class="req">*</span></label>
+                  <input class="form-input" type="email" id="email" name="email" data-validate="required email" autocomplete="email" />
+                  <span class="form-error"></span>
+                </div>
+                <div class="form-field">
+                  <label class="form-label" for="phone">Phone <span class="req">*</span></label>
+                  <div class="flex flex-gap-2">
+                    <select class="form-select" id="phoneCode" name="phoneCode" style="max-width:120px;">
+                      <option value="+254">+254</option>
+                      <option value="+241">+241</option>
+                      <option value="+33">+33</option>
+                      <option value="+44">+44</option>
+                      <option value="+1">+1</option>
+                      <option value="+39">+39</option>
+                      <option value="">Other</option>
+                    </select>
+                    <input class="form-input" type="tel" id="phone" name="phone" data-validate="required phone" autocomplete="tel" />
+                  </div>
+                  <span class="form-error"></span>
+                </div>
+                <div class="form-field">
+                  <label class="form-label" for="whatsappAvailable">WhatsApp available?</label>
+                  <select class="form-select" id="whatsappAvailable" name="whatsappAvailable">
+                    <option value="Yes">Yes — same number</option>
+                    <option value="No">No</option>
+                    <option value="Different number">Yes — different number</option>
+                  </select>
+                </div>
+                <div class="form-field">
+                  <label class="form-label" for="whatsappNumber">WhatsApp number (if different)</label>
+                  <input class="form-input" type="tel" id="whatsappNumber" name="whatsappNumber" />
+                </div>
+                <div class="form-field">
+                  <label class="form-label" for="customerCategory">Customer category <span class="req">*</span></label>
+                  <select class="form-select" id="customerCategory" name="customerCategory" data-validate="required">
+                    <option value="">Select…</option>
+                    <option value="Kenyan / Local customer">Kenyan / Local customer</option>
+                    <option value="International customer">International customer</option>
+                    <option value="Expatriate / Resident in Kenya">Expatriate / Resident in Kenya</option>
+                  </select>
+                  <span class="form-error"></span>
+                </div>
+                <div class="form-field">
+                  <label class="form-label" for="preferredLanguage">Preferred language</label>
+                  <select class="form-select" id="preferredLanguage" name="preferredLanguage">
+                    <option value="English">English</option>
+                    <option value="French">Français</option>
+                  </select>
+                </div>
+                <div class="form-field">
+                  <label class="form-label" for="contactMethod">Preferred contact method</label>
+                  <select class="form-select" id="contactMethod" name="contactMethod">
+                    <option value="Email">Email</option>
+                    <option value="Phone">Phone</option>
+                    <option value="WhatsApp">WhatsApp</option>
+                  </select>
+                </div>
+                <div class="form-field form-field--full">
+                  <label class="form-label" for="message">Additional message</label>
+                  <textarea class="form-textarea" id="message" name="message" placeholder="Anything else you'd like us to know…"></textarea>
+                </div>
+              </div>
+              <div class="wizard-actions">
+                <button type="button" class="btn btn--outline" data-wizard-back>Back</button>
+                <button type="button" class="btn btn--primary" data-wizard-next>Review <svg class="btn__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></button>
+              </div>
+            </div>
+
+            <!-- STEP 4 -->
+            <div class="wizard-panel">
+              <div class="wizard-head">
+                <h2>Review &amp; submit</h2>
+                <p>Please review your details below. You can go back to edit any step.</p>
+              </div>
+              <div class="review-list"></div>
+              <label class="choice" style="margin-top: var(--sp-6);">
+                <input type="checkbox" name="privacyAck" id="privacyAck" />
+                <span class="choice__box"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg></span>
+                <span class="choice__label">I acknowledge that this is a demonstration submission and not a live rental request.</span>
+              </label>
+              <div class="demo-notice">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><line x1="12" y1="16" x2="12" y2="12"/><line x1="12" y1="8" x2="12.01" y2="8"/></svg>
+                <span data-i18n="form.demoNotice">Demonstration only — your enquiry is saved locally in this prototype and has not been transmitted to ENGEL AGENCY.</span>
+              </div>
+              <div class="wizard-actions">
+                <button type="button" class="btn btn--outline" data-wizard-back>Back</button>
+                <button type="button" class="btn btn--primary btn--lg" data-wizard-submit>Submit Enquiry <svg class="btn__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg></button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Success screen -->
+          <div class="success-screen" style="display:none;">
+            <div class="success-screen__icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+            </div>
+            <h2 data-i18n="form.successTitle">Thank you — your enquiry has been recorded.</h2>
+            <p data-i18n="form.successBody">Demonstration only — your enquiry has been saved locally in this prototype and has not been transmitted to ENGEL AGENCY.</p>
+            <div class="success-ref">
+              <span class="success-ref__label" data-i18n="form.reference">Your reference number</span>
+              <span class="success-ref__code">—</span>
+            </div>
+            <div>
+              <a href="../index.html" class="btn btn--primary" data-i18n="form.returnHome">Return to Homepage</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-bottom" style="border-top:none; padding-top:0;">
+        <span>© <span id="year"></span> ENGEL AGENCY. <span data-i18n="footer.rights">All rights reserved.</span></span>
+        <div class="footer-legal">
+          <a href="privacy.html" data-i18n="footer.privacy">Privacy</a>
+          <a href="#" data-i18n="footer.terms">Terms</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <button class="back-to-top" aria-label="Back to top">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="12" y1="19" x2="12" y2="5"/><polyline points="5 12 12 5 19 12"/></svg>
+  </button>
+
+  <script src="../assets/js/demo-storage.js"></script>
+  <script src="../assets/js/language.js"></script>
+  <script src="../assets/js/navigation.js"></script>
+  <script src="../assets/js/interactions.js"></script>
+  <script src="../assets/js/forms.js"></script>
+  <script src="../assets/js/property-form.js"></script>
+  <script src="../assets/js/main.js"></script>
+  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>

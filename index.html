@@ -1,0 +1,968 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ENGEL AGENCY — Your Journey. Your Comfort. Our Commitment.</title>
+  <meta name="description" content="ENGEL AGENCY — multi-service assistance, travel, property and mobility company focused on Kenya. Airport assistance, medical coordination, property search, travel experiences, car rental and parcel delivery." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,500;14..32,600;14..32,700;14..32,800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/css/variables.css" />
+  <link rel="stylesheet" href="assets/css/reset.css" />
+  <link rel="stylesheet" href="assets/css/typography.css" />
+  <link rel="stylesheet" href="assets/css/layout.css" />
+  <link rel="stylesheet" href="assets/css/components.css" />
+  <link rel="stylesheet" href="assets/css/forms.css" />
+  <link rel="stylesheet" href="assets/css/animations.css" />
+  <link rel="stylesheet" href="assets/css/responsive.css" />
+
+  <!-- ===== DARK PREMIUM HOMEPAGE ===== -->
+  <style>
+    /* ---------- TOKENS ---------- */
+    :root {
+      --bg-0: #08090D;
+      --bg-1: #0D0F14;
+      --bg-2: #13161D;
+      --bg-3: #1A1E27;
+      --line: rgba(255,255,255,0.07);
+      --line-strong: rgba(255,255,255,0.14);
+      --white: #F5F6F8;
+      --muted: rgba(245,246,248,0.55);
+      --muted-2: rgba(245,246,248,0.38);
+      --magenta: #F329A7;
+      --magenta-2: #C91C87;
+      --magenta-glow: rgba(243,41,167,0.35);
+      --radius: 20px;
+      --radius-sm: 14px;
+      --ease: cubic-bezier(0.25, 0.46, 0.45, 0.94);
+      --shadow: 0 24px 60px -18px rgba(0,0,0,0.7);
+    }
+
+    /* ---------- BASE ---------- */
+    html { background: var(--bg-0); }
+    body {
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      background: var(--bg-0);
+      color: var(--white);
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+      overflow-x: hidden;
+    }
+    h1, h2, h3, h4 { font-weight: 700; letter-spacing: -0.025em; line-height: 1.15; color: var(--white); }
+    .display-xl { font-size: clamp(2.7rem, 6vw, 5rem); font-weight: 800; letter-spacing: -0.035em; line-height: 1.05; }
+    .lead { font-size: 1.1rem; color: var(--muted); line-height: 1.7; }
+
+    .eyebrow {
+      display: inline-block;
+      font-size: 0.72rem;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.16em;
+      color: var(--magenta);
+      margin-bottom: 0.75rem;
+    }
+
+    /* ---------- HEADER ---------- */
+    .site-header {
+      position: fixed; top: 0; left: 0; right: 0; z-index: 1000;
+      background: transparent;
+      border-bottom: 1px solid transparent;
+      transition: background .35s var(--ease), border-color .35s var(--ease), backdrop-filter .35s var(--ease);
+    }
+    .site-header .nav-link { color: rgba(245,246,248,0.85); font-weight: 500; font-size: 0.9rem; }
+    .site-header .brand__name { color: var(--white); font-weight: 700; letter-spacing: -0.02em; }
+    .site-header .brand__tag { color: var(--muted-2); font-size: 0.7rem; letter-spacing: 0.06em; }
+    .site-header .nav-link:hover,
+    .site-header .nav-link[aria-current="page"] { color: var(--magenta); }
+    .site-header .nav-toggle__box span { background: var(--white); }
+    .site-header .lang-switch { background: rgba(255,255,255,0.06); border: 1px solid var(--line); }
+    .site-header .lang-switch__btn { color: var(--muted); }
+    .site-header .lang-switch__btn.is-active { background: var(--magenta); color: #fff; }
+
+    .site-header.is-scrolled {
+      background: rgba(8,9,13,0.82);
+      backdrop-filter: blur(22px) saturate(140%);
+      -webkit-backdrop-filter: blur(22px) saturate(140%);
+      border-bottom-color: var(--line);
+    }
+
+    .brand__logo { height: 88px; width: auto; display: block; object-fit: contain; transition: transform .4s var(--ease); }
+    .brand:hover .brand__logo { transform: scale(1.04); }
+    .brand__mark { display: inline-flex; align-items: center; }
+
+    .btn--primary {
+      background: linear-gradient(135deg, var(--magenta), var(--magenta-2));
+      color: #fff; border: none; border-radius: 100px;
+      padding: 0.85rem 1.9rem; font-weight: 600; font-size: 0.9rem;
+      letter-spacing: -0.01em; cursor: pointer;
+      display: inline-flex; align-items: center; gap: 0.5rem;
+      box-shadow: 0 10px 30px -8px var(--magenta-glow);
+      transition: transform .3s var(--ease), box-shadow .3s var(--ease), filter .3s var(--ease);
+      text-decoration: none;
+    }
+    .btn--primary:hover { transform: translateY(-2px); box-shadow: 0 16px 40px -8px var(--magenta-glow); filter: brightness(1.08); }
+
+    .btn--outline-light {
+      background: rgba(255,255,255,0.03);
+      color: var(--white);
+      border: 1px solid var(--line-strong);
+      border-radius: 100px;
+      padding: 0.85rem 1.9rem;
+      font-weight: 500; font-size: 0.9rem;
+      cursor: pointer; text-decoration: none;
+      display: inline-flex; align-items: center; gap: 0.5rem;
+      transition: all .3s var(--ease);
+      backdrop-filter: blur(6px);
+    }
+    .btn--outline-light:hover { background: rgba(255,255,255,0.08); border-color: rgba(255,255,255,0.35); transform: translateY(-2px); }
+
+    /* ---------- HERO ---------- */
+    .hero {
+      position: relative;
+      min-height: 100vh;
+      display: flex; align-items: center;
+      overflow: hidden;
+      isolation: isolate;
+    }
+    .hero__media { position: absolute; inset: 0; z-index: 0; }
+    .hero__media video { width: 100%; height: 100%; object-fit: cover; position: absolute; inset: 0; }
+    .hero__media::after {
+      content: '';
+      position: absolute; inset: 0;
+      background:
+        radial-gradient(ellipse at 20% 20%, rgba(243,41,167,0.16) 0%, transparent 55%),
+        linear-gradient(180deg, rgba(8,9,13,0.72) 0%, rgba(8,9,13,0.55) 35%, rgba(8,9,13,0.90) 78%, var(--bg-0) 100%);
+      z-index: 1;
+    }
+    .hero__content { position: relative; z-index: 2; max-width: 880px; padding: 8rem 0 6rem; color: var(--white); }
+    .hero__eyebrow {
+      display: inline-block;
+      background: rgba(255,255,255,0.06);
+      border: 1px solid var(--line-strong);
+      backdrop-filter: blur(8px);
+      padding: 0.4rem 1rem; border-radius: 100px;
+      font-size: 0.72rem; font-weight: 600; letter-spacing: 0.14em;
+      color: rgba(255,255,255,0.85); margin-bottom: 1.5rem;
+    }
+    .hero__title { margin-bottom: 1.5rem; text-wrap: balance; }
+    .hero__title span { color: var(--magenta); }
+    .hero__lead { font-size: clamp(1.05rem, 1.5vw, 1.3rem); color: rgba(255,255,255,0.72); max-width: 620px; margin-bottom: 2.5rem; line-height: 1.65; }
+    .hero__actions { display: flex; flex-wrap: wrap; gap: 1rem; align-items: center; }
+
+    /* ---------- SECTIONS ---------- */
+    .section { padding: 6.5rem 0; position: relative; }
+    .section--alt { background: var(--bg-1); }
+    .section--dark { background: var(--bg-0); }
+
+    .section-head { max-width: 720px; margin-bottom: 3.5rem; }
+    .section-head--center { margin-left: auto; margin-right: auto; text-align: center; }
+    .section-head h2 { font-size: clamp(1.9rem, 3.6vw, 2.9rem); margin: 0.6rem 0 1rem; }
+    .section-head .lead { max-width: 620px; }
+    .section-head--center .lead { margin-left: auto; margin-right: auto; }
+
+    /* ---------- SERVICE CARDS ---------- */
+    .service-card {
+      background: linear-gradient(180deg, var(--bg-2), var(--bg-1));
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      overflow: hidden;
+      display: flex; flex-direction: column;
+      transition: transform .45s var(--ease), border-color .45s var(--ease), box-shadow .45s var(--ease);
+      box-shadow: 0 10px 30px -12px rgba(0,0,0,0.6);
+    }
+    .service-card:hover {
+      transform: translateY(-8px);
+      border-color: rgba(243,41,167,0.45);
+      box-shadow: 0 30px 60px -20px rgba(243,41,167,0.25), 0 10px 30px -12px rgba(0,0,0,0.8);
+    }
+    .service-card__media { position: relative; aspect-ratio: 16 / 10; overflow: hidden; }
+    .service-card__media img { width: 100%; height: 100%; object-fit: cover; transition: transform .7s var(--ease); filter: brightness(0.85) saturate(0.95); }
+    .service-card:hover .service-card__media img { transform: scale(1.06); filter: brightness(0.95) saturate(1.05); }
+    .service-card__media::after {
+      content: ''; position: absolute; inset: 0;
+      background: linear-gradient(180deg, transparent 40%, rgba(8,9,13,0.75) 100%);
+    }
+    .service-card__badge {
+      position: absolute; top: 1rem; left: 1rem; z-index: 2;
+      background: rgba(8,9,13,0.65); backdrop-filter: blur(8px);
+      border: 1px solid var(--line-strong);
+      color: var(--white); font-size: 0.68rem; font-weight: 700; letter-spacing: 0.1em;
+      padding: 0.35rem 0.75rem; border-radius: 100px;
+    }
+    .service-card__body { padding: 1.75rem; flex: 1; display: flex; flex-direction: column; }
+    .service-card__body h3 { font-size: 1.2rem; margin-bottom: 0.6rem; }
+    .service-card__body p { color: var(--muted); font-size: 0.92rem; flex: 1; margin-bottom: 1.25rem; }
+
+    .card__link {
+      display: inline-flex; align-items: center; gap: 0.4rem;
+      font-weight: 600; font-size: 0.85rem; color: var(--magenta);
+      text-decoration: none; transition: gap .3s var(--ease);
+      letter-spacing: 0.02em;
+    }
+    .card__link:hover { gap: 0.75rem; }
+    .card__link svg { width: 15px; height: 15px; }
+
+    /* ---------- FEATURE CARDS ---------- */
+    .feature-card {
+      background: var(--bg-2);
+      border: 1px solid var(--line);
+      border-radius: var(--radius-sm);
+      padding: 2rem 1.5rem;
+      text-align: center;
+      transition: transform .4s var(--ease), border-color .4s var(--ease), background .4s var(--ease);
+    }
+    .feature-card:hover { transform: translateY(-6px); border-color: rgba(243,41,167,0.35); background: var(--bg-3); }
+    .feature-card__icon {
+      width: 54px; height: 54px; margin: 0 auto 1.25rem;
+      background: rgba(243,41,167,0.10);
+      border: 1px solid rgba(243,41,167,0.25);
+      border-radius: 16px;
+      display: flex; align-items: center; justify-content: center;
+      color: var(--magenta);
+    }
+    .feature-card__icon svg { width: 24px; height: 24px; }
+    .feature-card h3 { font-size: 1rem; margin-bottom: 0.5rem; }
+    .feature-card p { font-size: 0.86rem; color: var(--muted); margin: 0; }
+
+    /* ---------- STEPS (FORCED FIX) ---------- */
+    .steps {
+      display: grid !important;
+      grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)) !important;
+      gap: 1.25rem !important;
+      counter-reset: none !important;
+    }
+    .step {
+      background: var(--bg-2) !important;
+      border: 1px solid var(--line) !important;
+      border-radius: var(--radius-sm) !important;
+      padding: 1.9rem 1.6rem 1.75rem !important;
+      transition: transform .4s var(--ease), border-color .4s var(--ease), background .4s var(--ease) !important;
+      position: relative !important;
+      display: flex !important;
+      flex-direction: column !important;
+      gap: 0.55rem !important;
+      text-align: left !important;
+      overflow: hidden !important;
+    }
+    .step:hover {
+      transform: translateY(-6px) !important;
+      border-color: rgba(243,41,167,0.35) !important;
+      background: var(--bg-3) !important;
+    }
+    .step::before,
+    .step::after {
+      content: none !important;
+      display: none !important;
+      position: static !important;
+      font-size: inherit !important;
+      color: inherit !important;
+      background: none !important;
+      width: auto !important;
+      height: auto !important;
+    }
+    .step .step__num {
+      display: block !important;
+      position: static !important;
+      font-size: 0.7rem !important;
+      font-weight: 700 !important;
+      letter-spacing: 0.16em !important;
+      color: var(--magenta) !important;
+      line-height: 1 !important;
+      margin: 0 0 0.35rem 0 !important;
+      padding: 0 !important;
+      opacity: 1 !important;
+      float: none !important;
+      top: auto !important;
+      left: auto !important;
+      right: auto !important;
+      bottom: auto !important;
+      transform: none !important;
+      z-index: auto !important;
+    }
+    .step h4 {
+      font-size: 0.95rem !important;
+      margin: 0 !important;
+      line-height: 1.35 !important;
+      color: var(--white) !important;
+      position: static !important;
+    }
+    .step p {
+      font-size: 0.83rem !important;
+      color: var(--muted) !important;
+      margin: 0 !important;
+      line-height: 1.55 !important;
+      position: static !important;
+    }
+
+    /* ---------- CTA BAND ---------- */
+    .cta-band {
+      background:
+        radial-gradient(ellipse at 80% 20%, rgba(243,41,167,0.22) 0%, transparent 55%),
+        linear-gradient(135deg, #101219 0%, #0A0B10 100%);
+      border: 1px solid var(--line-strong);
+      border-radius: var(--radius);
+      padding: 3.5rem 3rem;
+      position: relative;
+      overflow: hidden;
+      box-shadow: var(--shadow);
+    }
+    .cta-band__content { position: relative; z-index: 1; max-width: 640px; }
+    .cta-band h2 { font-size: clamp(1.6rem, 3vw, 2.3rem); margin-bottom: 0.75rem; }
+    .cta-band p { color: var(--muted); font-size: 1.02rem; margin-bottom: 1.75rem; }
+    .form-select {
+      background: rgba(255,255,255,0.04) !important;
+      border: 1px solid var(--line-strong) !important;
+      color: var(--white) !important;
+      border-radius: 100px !important;
+      padding: 0.8rem 1.25rem !important;
+    }
+    .form-select option { background: var(--bg-2); color: var(--white); }
+
+    /* ---------- FOOTER ---------- */
+    .site-footer { background: var(--bg-0); border-top: 1px solid var(--line); padding: 4rem 0 2rem; color: var(--muted); }
+    .footer-grid { display: grid; grid-template-columns: 2fr 1fr 1fr 1fr; gap: 2.5rem; margin-bottom: 3rem; }
+    .footer-brand .brand__name { color: var(--white); }
+    .footer-brand .brand__tag { color: var(--muted-2); }
+    .footer-about { font-size: 0.88rem; line-height: 1.65; color: var(--muted); margin-top: 1rem; max-width: 320px; }
+    .footer-col h4 { font-size: 0.72rem; font-weight: 600; text-transform: uppercase; letter-spacing: 0.12em; color: var(--muted-2); margin-bottom: 1rem; }
+    .footer-col ul { list-style: none; padding: 0; margin: 0; display: flex; flex-direction: column; gap: 0.6rem; }
+    .footer-col a { color: rgba(245,246,248,0.75); text-decoration: none; font-size: 0.88rem; transition: color .3s var(--ease); }
+    .footer-col a:hover { color: var(--magenta); }
+    .footer-social { display: flex; gap: 0.75rem; }
+    .footer-social a {
+      width: 36px; height: 36px; border-radius: 50%;
+      border: 1px solid var(--line-strong);
+      display: flex; align-items: center; justify-content: center;
+      color: var(--muted);
+      transition: all .3s var(--ease);
+    }
+    .footer-social a:hover { background: var(--magenta); border-color: var(--magenta); color: #fff; }
+    .footer-social svg { width: 15px; height: 15px; }
+    .footer-bottom {
+      border-top: 1px solid var(--line);
+      padding-top: 1.5rem;
+      display: flex; justify-content: space-between; align-items: center;
+      font-size: 0.82rem; color: var(--muted-2);
+    }
+    .footer-legal { display: flex; gap: 1.5rem; }
+    .footer-legal a { color: var(--muted-2); text-decoration: none; transition: color .3s var(--ease); }
+    .footer-legal a:hover { color: var(--white); }
+
+    /* ---------- REVEAL ---------- */
+    .reveal { opacity: 0; transform: translateY(28px); transition: opacity .9s var(--ease), transform .9s var(--ease); }
+    .reveal.is-visible { opacity: 1; transform: translateY(0); }
+    .reveal-delay-1 { transition-delay: .1s; }
+    .reveal-delay-2 { transition-delay: .2s; }
+    .reveal-delay-3 { transition-delay: .3s; }
+    .reveal-delay-4 { transition-delay: .4s; }
+
+    /* ---------- IMAGE FIGURES ---------- */
+    .img-ratio-4-3 { aspect-ratio: 4 / 3; border-radius: var(--radius); overflow: hidden; position: relative; border: 1px solid var(--line); box-shadow: var(--shadow); }
+    .img-ratio-4-3 img { filter: brightness(0.9) saturate(0.98); transition: transform .8s var(--ease), filter .8s var(--ease); }
+    .img-ratio-4-3:hover img { transform: scale(1.04); filter: brightness(1) saturate(1.05); }
+    .img-figure__caption {
+      position: absolute; bottom: 0.75rem; left: 0.75rem; z-index: 2;
+      background: rgba(8,9,13,0.65); backdrop-filter: blur(8px);
+      border: 1px solid var(--line-strong);
+      color: rgba(255,255,255,0.8); font-size: 0.65rem; font-weight: 500;
+      padding: 0.25rem 0.65rem; border-radius: 100px;
+    }
+
+    /* ---------- MOBILE MENU ---------- */
+    .mobile-menu {
+      background: var(--bg-1);
+      border: 1px solid var(--line);
+      box-shadow: var(--shadow);
+      border-radius: 0 0 var(--radius) var(--radius);
+    }
+    .mobile-nav__link { color: var(--white); font-weight: 500; }
+    .mobile-nav__link:hover { color: var(--magenta); }
+    .mobile-subnav__link { color: var(--muted); }
+    .mobile-subnav__link:hover { color: var(--magenta); }
+
+    /* ---------- NAV DROPDOWNS ---------- */
+    .dropdown {
+      background: rgba(13,15,20,0.97);
+      backdrop-filter: blur(20px);
+      border: 1px solid var(--line-strong);
+      border-radius: var(--radius-sm);
+      box-shadow: var(--shadow);
+    }
+    .dropdown__title { color: var(--white); }
+    .dropdown__desc { color: var(--muted); }
+    .dropdown__icon { color: var(--magenta); }
+    .dropdown__item:hover { background: rgba(255,255,255,0.04); }
+
+    /* ---------- UTILITY / GRID ---------- */
+    .grid--3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.75rem; }
+    .grid--4 { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1.5rem; }
+    .grid--2 { display: grid; grid-template-columns: 1fr 1fr; gap: var(--sp-12, 3rem); }
+    .text-balance { text-wrap: balance; }
+    .sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0,0,0,0); white-space: nowrap; border: 0; }
+    .back-to-top { background: var(--bg-2); border: 1px solid var(--line-strong); color: var(--white); }
+    .back-to-top:hover { background: var(--magenta); border-color: var(--magenta); }
+
+    /* ---------- RESPONSIVE ---------- */
+    @media (max-width: 1024px) {
+      .grid--3 { grid-template-columns: repeat(2, 1fr); }
+      .grid--4 { grid-template-columns: repeat(2, 1fr); }
+      .footer-grid { grid-template-columns: 1fr 1fr; }
+    }
+    @media (max-width: 768px) {
+      .grid--3, .grid--4, .grid--2 { grid-template-columns: 1fr; }
+      .footer-grid { grid-template-columns: 1fr; gap: 2rem; }
+      .hero__content { padding: 6rem 0 4rem; }
+      .section { padding: 4.5rem 0; }
+      .cta-band { padding: 2.5rem 1.75rem; }
+      .footer-bottom { flex-direction: column; gap: 1rem; text-align: center; }
+      .footer-legal { justify-content: center; }
+      .brand__logo { height: 42px; }
+    }
+    @media (max-width: 480px) {
+      .hero__actions { flex-direction: column; align-items: stretch; }
+      .hero__actions .btn { width: 100%; justify-content: center; }
+    }
+  </style>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- ============ HEADER ============ -->
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html" aria-label="ENGEL AGENCY — Home">
+        <span class="brand__mark" aria-hidden="true">
+          <img
+            class="brand__logo"
+            src="assets/images/brand/logo.png"
+            alt="ENGEL AGENCY logo"
+            width="52"
+            height="52"
+            onerror="this.style.display='none'; this.nextElementSibling.style.display='inline-flex';"
+          />
+          <svg
+            width="44" height="44" viewBox="0 0 44 44" fill="none"
+            xmlns="http://www.w3.org/2000/svg"
+            style="display:none;"
+            aria-hidden="true"
+          >
+            <rect width="44" height="44" rx="8" fill="#0D0F14"/>
+            <path d="M14 16h16v4H18v4h10v4H18v4h12v4H14V16z" fill="#F329A7"/>
+          </svg>
+        </span>
+        <span class="brand__text">
+          <span class="brand__name">ENGEL AGENCY</span>
+          <span class="brand__tag" data-i18n="brand.tagline">Assistance · Travel · Property</span>
+        </span>
+      </a>
+
+      <nav class="primary-nav" aria-label="Primary">
+        <div class="nav-item">
+          <a class="nav-link" href="index.html" data-i18n="nav.home">Home</a>
+        </div>
+        <div class="nav-item">
+          <a class="nav-link" href="pages/about.html" data-i18n="nav.about">About</a>
+        </div>
+        <div class="nav-item">
+          <a class="nav-link" href="pages/services.html" aria-haspopup="true" aria-expanded="false">
+            <span data-i18n="nav.services">Services</span>
+            <svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
+          </a>
+          <div class="dropdown" role="menu">
+            <a class="dropdown__item" href="pages/airport-assistance.html" role="menuitem">
+              <span class="dropdown__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17.8 19.2 16 11l3.5-3.5C21 6 21.5 4 21 3c-1-.5-3 0-4.5 1.5L13 8 4.8 6.2c-.5-.1-.9.1-1.1.5l-.3.5c-.2.5-.1 1 .3 1.3L9 12l-2 3H4l-1 1 3 2 2 3 1-1v-3l3-2 3.5 5.3c.3.4.8.5 1.3.3l.5-.2c.4-.3.6-.7.5-1.2z"/></svg></span>
+              <span><span class="dropdown__title" data-i18n="nav.airport">Airport Assistance</span><span class="dropdown__desc" data-i18n="home.services.airportDesc">Meet-and-greet and passenger support at Kenyan airports.</span></span>
+            </a>
+            <a class="dropdown__item" href="pages/medical-assistance.html" role="menuitem">
+              <span class="dropdown__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"/></svg></span>
+              <span><span class="dropdown__title" data-i18n="nav.medical">Medical Assistance</span><span class="dropdown__desc" data-i18n="home.services.medicalDesc">Coordination of appointments and patient logistics.</span></span>
+            </a>
+            <a class="dropdown__item" href="pages/property-assistance.html" role="menuitem">
+              <span class="dropdown__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m3 9 9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg></span>
+              <span><span class="dropdown__title" data-i18n="nav.property">Home &amp; Property</span><span class="dropdown__desc" data-i18n="home.services.propertyDesc">Property search and settling-in support in Nairobi.</span></span>
+            </a>
+            <a class="dropdown__item" href="pages/car-rental.html" role="menuitem">
+              <span class="dropdown__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 17h14M5 17a2 2 0 1 1-4 0 2 2 0 0 1 4 0zm14 0a2 2 0 1 1-4 0 2 2 0 0 1 4 0z"/><path d="M3 17V11l2-5h14l2 5v6"/><path d="M3 11h18"/></svg></span>
+              <span><span class="dropdown__title" data-i18n="nav.car">Car Rental</span><span class="dropdown__desc" data-i18n="home.services.carDesc">Short-term and long-term mobility arrangements.</span></span>
+            </a>
+            <a class="dropdown__item" href="pages/parcel-delivery.html" role="menuitem">
+              <span class="dropdown__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m7.5 4.27 9 5.15"/><path d="M21 8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16Z"/><path d="m3.3 7 8.7 5 8.7-5"/><path d="M12 22V12"/></svg></span>
+              <span><span class="dropdown__title" data-i18n="nav.parcel">Parcel Delivery</span><span class="dropdown__desc" data-i18n="home.services.parcelDesc">Coordinated parcel assistance from collection to delivery.</span></span>
+            </a>
+          </div>
+        </div>
+        <div class="nav-item">
+          <a class="nav-link" href="pages/travel.html" aria-haspopup="true" aria-expanded="false">
+            <span data-i18n="nav.travel">Travel &amp; Experiences</span>
+            <svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
+          </a>
+          <div class="dropdown" role="menu">
+            <a class="dropdown__item" href="pages/travel.html" role="menuitem">
+              <span class="dropdown__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg></span>
+              <span><span class="dropdown__title" data-i18n="nav.travel">Travel &amp; Tourism</span><span class="dropdown__desc">Curated experiences across Kenya.</span></span>
+            </a>
+            <a class="dropdown__item" href="pages/kenya-experience.html" role="menuitem">
+              <span class="dropdown__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M2 20h20M4 20V8l8-6 8 6v12"/><path d="M9 20v-6h6v6"/></svg></span>
+              <span><span class="dropdown__title" data-i18n="nav.kenyaExperience">The Kenya Experience</span><span class="dropdown__desc">Youth educational programme — 10–16 years.</span></span>
+            </a>
+            <a class="dropdown__item" href="pages/kenya-discovery-tour.html" role="menuitem">
+              <span class="dropdown__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2v20M2 12h20"/><circle cx="12" cy="12" r="4"/></svg></span>
+              <span><span class="dropdown__title" data-i18n="nav.kenyaDiscovery">Kenya Discovery Tour</span><span class="dropdown__desc">7-day curated discovery journey.</span></span>
+            </a>
+          </div>
+        </div>
+        <div class="nav-item">
+          <a class="nav-link" href="pages/contact.html" data-i18n="nav.contact">Contact</a>
+        </div>
+      </nav>
+
+      <div class="header-actions">
+        <div class="lang-switch" role="group" aria-label="Language">
+          <button class="lang-switch__btn is-active" data-lang="en" type="button">EN</button>
+          <button class="lang-switch__btn" data-lang="fr" type="button">FR</button>
+        </div>
+        <a href="pages/contact.html" class="btn btn--primary btn--sm" data-i18n="nav.enquire">Enquire Now</a>
+        <button class="nav-toggle" aria-expanded="false" aria-controls="mobile-menu" aria-label="Open menu">
+          <span class="nav-toggle__box"><span></span><span></span><span></span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- ============ MOBILE MENU ============ -->
+  <div class="mobile-menu" id="mobile-menu">
+    <nav class="mobile-nav" aria-label="Mobile">
+      <a class="mobile-nav__link" href="index.html" data-i18n="nav.home">Home</a>
+      <a class="mobile-nav__link" href="pages/about.html" data-i18n="nav.about">About</a>
+      <button class="mobile-nav__link" aria-expanded="false" aria-controls="m-services">
+        <span data-i18n="nav.services">Services</span>
+        <svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
+      </button>
+      <div class="mobile-subnav" id="m-services">
+        <a class="mobile-subnav__link" href="pages/airport-assistance.html" data-i18n="nav.airport">Airport Assistance</a>
+        <a class="mobile-subnav__link" href="pages/medical-assistance.html" data-i18n="nav.medical">Medical Assistance</a>
+        <a class="mobile-subnav__link" href="pages/property-assistance.html" data-i18n="nav.property">Home &amp; Property</a>
+        <a class="mobile-subnav__link" href="pages/car-rental.html" data-i18n="nav.car">Car Rental</a>
+        <a class="mobile-subnav__link" href="pages/parcel-delivery.html" data-i18n="nav.parcel">Parcel Delivery</a>
+      </div>
+      <button class="mobile-nav__link" aria-expanded="false" aria-controls="m-travel">
+        <span data-i18n="nav.travel">Travel &amp; Experiences</span>
+        <svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
+      </button>
+      <div class="mobile-subnav" id="m-travel">
+        <a class="mobile-subnav__link" href="pages/travel.html" data-i18n="nav.travel">Travel &amp; Tourism</a>
+        <a class="mobile-subnav__link" href="pages/kenya-experience.html" data-i18n="nav.kenyaExperience">The Kenya Experience</a>
+        <a class="mobile-subnav__link" href="pages/kenya-discovery-tour.html" data-i18n="nav.kenyaDiscovery">Kenya Discovery Tour</a>
+      </div>
+      <a class="mobile-nav__link" href="pages/contact.html" data-i18n="nav.contact">Contact</a>
+    </nav>
+    <div class="mobile-menu__cta">
+      <div class="lang-switch" role="group" aria-label="Language" style="justify-content:flex-start;">
+        <button class="lang-switch__btn is-active" data-lang="en" type="button">English</button>
+        <button class="lang-switch__btn" data-lang="fr" type="button">Français</button>
+      </div>
+      <a href="pages/contact.html" class="btn btn--primary btn--block" data-i18n="nav.enquire">Enquire Now</a>
+    </div>
+  </div>
+
+  <main id="main">
+
+    <!-- ============ HERO ============ -->
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero__media">
+        <video
+          autoplay
+          muted
+          loop
+          playsinline
+          preload="auto"
+          poster="https://images.unsplash.com/photo-1611348586804-61bf6c080437?w=1920&q=80"
+          aria-hidden="true"
+        >
+          <source src="assets/images/home/hero.mp4" type="video/mp4" />
+          <source src="assets/images/home/hero.webm" type="video/webm" />
+        </video>
+      </div>
+      <div class="container hero__content">
+        <span class="eyebrow hero__eyebrow" data-i18n="home.intro.eyebrow">Who We Are</span>
+        <h1 class="display-xl hero__title text-balance" id="hero-title">
+          <span data-i18n="home.hero.title">Your Journey. Your Comfort. Our Commitment.</span>
+        </h1>
+        <p class="hero__lead" data-i18n="home.hero.lead">Professional assistance, travel experiences and personalised services designed around your needs in Kenya.</p>
+        <div class="hero__actions">
+          <a href="pages/services.html" class="btn btn--primary btn--lg">
+            <span data-i18n="common.exploreServices">Explore Our Services</span>
+            <svg class="btn__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+          </a>
+          <a href="pages/contact.html" class="btn btn--outline-light btn--lg" data-i18n="common.contactTeam">Contact Our Team</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ INTRO ============ -->
+    <section class="section" aria-labelledby="intro-title">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow" data-i18n="home.intro.eyebrow">Who We Are</span>
+          <h2 id="intro-title" class="text-balance" data-i18n="home.intro.title">More than a service. A better experience.</h2>
+          <p class="lead" data-i18n="home.intro.body">ENGEL AGENCY is a multi-service assistance, travel, property and mobility company focused on Kenya. We serve local and international customers with reliability, professionalism and genuine care — from the moment you land to the moment you feel at home.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ SERVICE DIVISIONS ============ -->
+    <section class="section section--alt" aria-labelledby="services-title">
+      <div class="container">
+        <div class="section-head section-head--center reveal">
+          <span class="eyebrow" data-i18n="home.services.eyebrow">What We Do</span>
+          <h2 id="services-title" class="text-balance" data-i18n="home.services.title">Six service divisions. One standard of care.</h2>
+        </div>
+        <div class="grid grid--3">
+          <article class="service-card reveal">
+            <div class="service-card__media">
+              <img src="assets/images/home/angl1.jpg" alt="Airport terminal" loading="lazy" />
+              <span class="service-card__badge">01</span>
+            </div>
+            <div class="service-card__body">
+              <h3 data-i18n="home.services.airport">Airport Assistance</h3>
+              <p data-i18n="home.services.airportDesc">Meet-and-greet, arrival and departure coordination, and passenger support at Kenyan airports.</p>
+              <a href="pages/airport-assistance.html" class="card__link">
+                <span data-i18n="common.learnMore">Learn More</span>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+              </a>
+            </div>
+          </article>
+
+          <article class="service-card reveal reveal-delay-1">
+            <div class="service-card__media">
+              <img src="assets/images/home/angl2.jpg" alt="Medical facility" loading="lazy" />
+              <span class="service-card__badge">02</span>
+            </div>
+            <div class="service-card__body">
+              <h3 data-i18n="home.services.medical">Medical Assistance</h3>
+              <p data-i18n="home.services.medicalDesc">Coordination of medical appointments, facilities and patient logistics — with discretion.</p>
+              <a href="pages/medical-assistance.html" class="card__link">
+                <span data-i18n="common.learnMore">Learn More</span>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+              </a>
+            </div>
+          </article>
+
+          <article class="service-card reveal reveal-delay-2">
+            <div class="service-card__media">
+              <img src="assets/images/home/angl3.jpg" alt="Modern apartment interior" loading="lazy" />
+              <span class="service-card__badge">03</span>
+            </div>
+            <div class="service-card__body">
+              <h3 data-i18n="home.services.property">Home &amp; Property Assistance</h3>
+              <p data-i18n="home.services.propertyDesc">Property search, rental guidance and settling-in support for your next home in Nairobi.</p>
+              <a href="pages/property-assistance.html" class="card__link">
+                <span data-i18n="common.learnMore">Learn More</span>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+              </a>
+            </div>
+          </article>
+
+          <article class="service-card reveal">
+            <div class="service-card__media">
+              <img src="assets/images/home/angl4.jpg" alt="Kenya safari wildlife" loading="lazy" />
+              <span class="service-card__badge">04</span>
+            </div>
+            <div class="service-card__body">
+              <h3 data-i18n="home.services.travel">Travel &amp; Tourism</h3>
+              <p data-i18n="home.services.travelDesc">Curated tourism experiences, excursions and educational travel across Kenya.</p>
+              <a href="pages/travel.html" class="card__link">
+                <span data-i18n="common.learnMore">Learn More</span>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+              </a>
+            </div>
+          </article>
+
+          <article class="service-card reveal reveal-delay-1">
+            <div class="service-card__media">
+              <img src="assets/images/home/angl5.jpg" alt="Executive vehicle" loading="lazy" />
+              <span class="service-card__badge">05</span>
+            </div>
+            <div class="service-card__body">
+              <h3 data-i18n="home.services.car">Car Rental</h3>
+              <p data-i18n="home.services.carDesc">Short-term and long-term mobility arrangements tailored to your stay.</p>
+              <a href="pages/car-rental.html" class="card__link">
+                <span data-i18n="common.learnMore">Learn More</span>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+              </a>
+            </div>
+          </article>
+
+          <article class="service-card reveal reveal-delay-2">
+            <div class="service-card__media">
+              <img src="assets/images/home/angl6.jpg" alt="Parcel logistics" loading="lazy" />
+              <span class="service-card__badge">06</span>
+            </div>
+            <div class="service-card__body">
+              <h3 data-i18n="home.services.parcel">Parcel Delivery</h3>
+              <p data-i18n="home.services.parcelDesc">Coordinated parcel assistance from collection to delivery.</p>
+              <a href="pages/parcel-delivery.html" class="card__link">
+                <span data-i18n="common.learnMore">Learn More</span>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+              </a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ PROPERTY SPOTLIGHT ============ -->
+    <section class="section" aria-labelledby="property-title">
+      <div class="container">
+        <div class="grid grid--2" style="align-items:center; gap: var(--sp-12);">
+          <div class="reveal">
+            <span class="eyebrow" data-i18n="home.property.eyebrow">Home &amp; Property</span>
+            <h2 id="property-title" class="text-balance" style="margin: var(--sp-4) 0;">“<span data-i18n="home.property.title">Find your place in Nairobi.</span>”</h2>
+            <p class="lead" data-i18n="home.property.body">From finding the right apartment to navigating your move, we help make settling into Nairobi easier — whether you are arriving for work, study or a new chapter.</p>
+            <a href="pages/property-assistance.html" class="btn btn--primary" style="margin-top: var(--sp-6);">
+              <span data-i18n="common.findProperty">Find Your Property</span>
+              <svg class="btn__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+            </a>
+          </div>
+          <div class="reveal reveal-delay-2">
+            <div class="img-ratio-4-3 img-figure">
+              <img src="https://images.unsplash.com/photo-1502672260266-1c1ef2d93688?w=900&q=80" alt="Modern Nairobi apartment" class="img-cover" loading="lazy" />
+              <span class="img-figure__caption">Representative imagery</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ KENYA EXPERIENCE ============ -->
+    <section class="section section--dark" aria-labelledby="kenya-title">
+      <div class="container">
+        <div class="grid grid--2" style="align-items:center; gap: var(--sp-12);">
+          <div class="reveal reveal-delay-2" style="order:2;">
+            <div class="img-ratio-4-3 img-figure">
+              <img src="https://images.unsplash.com/photo-1547471080-7cc2caa01a7e?w=900&q=80" alt="Kenyan safari landscape" class="img-cover" loading="lazy" />
+              <span class="img-figure__caption">Representative imagery</span>
+            </div>
+          </div>
+          <div class="reveal" style="order:1;">
+            <span class="eyebrow" data-i18n="home.kenya.eyebrow">Travel &amp; Experiences</span>
+            <h2 id="kenya-title" class="text-balance" style="margin: var(--sp-4) 0;">“<span data-i18n="home.kenya.title">Discover Kenya. Experience more.</span>”</h2>
+            <p class="lead" data-i18n="home.kenya.body">Our flagship youth educational programme combines English language learning with cultural discovery, wildlife exploration and supervised adventure for ages 10–16.</p>
+            <a href="pages/kenya-experience.html" class="btn btn--primary" style="margin-top: var(--sp-6);">
+              <span data-i18n="common.exploreExperience">Explore The Experience</span>
+              <svg class="btn__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ HOW IT WORKS ============ -->
+    <section class="section" aria-labelledby="steps-title">
+      <div class="container">
+        <div class="section-head section-head--center reveal">
+          <span class="eyebrow" data-i18n="home.steps.eyebrow">How It Works</span>
+          <h2 id="steps-title" data-i18n="home.steps.title">Five simple steps.</h2>
+        </div>
+        <div class="steps">
+          <div class="step reveal">
+            <span class="step__num">01</span>
+            <h4 data-i18n="home.steps.s1">Tell us what you need.</h4>
+            <p data-i18n="home.steps.s1d">Share your requirements through our enquiry forms or WhatsApp.</p>
+          </div>
+          <div class="step reveal reveal-delay-1">
+            <span class="step__num">02</span>
+            <h4 data-i18n="home.steps.s2">We understand your requirements.</h4>
+            <p data-i18n="home.steps.s2d">A member of our team reviews your request and clarifies details.</p>
+          </div>
+          <div class="step reveal reveal-delay-2">
+            <span class="step__num">03</span>
+            <h4 data-i18n="home.steps.s3">We prepare your proposal.</h4>
+            <p data-i18n="home.steps.s3d">You receive a tailored proposal outlining options and next steps.</p>
+          </div>
+          <div class="step reveal reveal-delay-3">
+            <span class="step__num">04</span>
+            <h4 data-i18n="home.steps.s4">We coordinate your service.</h4>
+            <p data-i18n="home.steps.s4d">Our team manages the arrangements from start to finish.</p>
+          </div>
+          <div class="step reveal reveal-delay-4">
+            <span class="step__num">05</span>
+            <h4 data-i18n="home.steps.s5">We follow up with you.</h4>
+            <p data-i18n="home.steps.s5d">We check in to ensure everything met your expectations.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ WHY ENGEL AGENCY ============ -->
+    <section class="section section--alt" aria-labelledby="values-title">
+      <div class="container">
+        <div class="section-head section-head--center reveal">
+          <span class="eyebrow" data-i18n="home.values.eyebrow">Why ENGEL AGENCY</span>
+          <h2 id="values-title" data-i18n="home.values.title">Built on trust. Delivered with care.</h2>
+        </div>
+        <div class="grid grid--4">
+          <div class="feature-card reveal">
+            <div class="feature-card__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg></div>
+            <h3 data-i18n="home.values.v1">Reliability</h3>
+            <p data-i18n="home.values.v1d">We do what we say we will do — every time.</p>
+          </div>
+          <div class="feature-card reveal reveal-delay-1">
+            <div class="feature-card__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg></div>
+            <h3 data-i18n="home.values.v2">Professionalism</h3>
+            <p data-i18n="home.values.v2d">Clear communication and structured service delivery.</p>
+          </div>
+          <div class="feature-card reveal reveal-delay-2">
+            <div class="feature-card__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg></div>
+            <h3 data-i18n="home.values.v3">Personalisation</h3>
+            <p data-i18n="home.values.v3d">Every enquiry is handled with individual attention.</p>
+          </div>
+          <div class="feature-card reveal reveal-delay-3">
+            <div class="feature-card__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg></div>
+            <h3 data-i18n="home.values.v4">International accessibility</h3>
+            <p data-i18n="home.values.v4d">We serve local and international customers with equal care.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CONTACT CTA ============ -->
+    <section class="section" aria-labelledby="cta-title">
+      <div class="container">
+        <div class="cta-band reveal">
+          <div class="cta-band__content">
+            <h2 id="cta-title" data-i18n="home.cta.title">How can we assist you today?</h2>
+            <p data-i18n="home.cta.body">Select a service and tell us what you need. Our team will respond promptly.</p>
+            <form class="flex flex-wrap flex-gap-4" style="align-items:center;" onsubmit="event.preventDefault(); window.location.href='pages/contact.html';">
+              <label class="sr-only" for="cta-service" data-i18n="home.cta.select">Select a service</label>
+              <select id="cta-service" class="form-select" style="min-width:260px;">
+                <option value="" data-i18n="home.cta.choose">Choose a service…</option>
+                <option value="airport" data-i18n="home.services.airport">Airport Assistance</option>
+                <option value="medical" data-i18n="home.services.medical">Medical Assistance</option>
+                <option value="property" data-i18n="home.services.property">Home &amp; Property Assistance</option>
+                <option value="travel" data-i18n="home.services.travel">Travel &amp; Tourism</option>
+                <option value="car" data-i18n="home.services.car">Car Rental</option>
+                <option value="parcel" data-i18n="home.services.parcel">Parcel Delivery</option>
+              </select>
+              <button type="submit" class="btn btn--primary btn--lg">
+                <span data-i18n="common.getInTouch">Get in Touch</span>
+                <svg class="btn__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+              </button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a class="brand" href="index.html">
+            <span class="brand__mark" aria-hidden="true">
+              <img
+                class="brand__logo"
+                src="assets/images/brand/logo.png"
+                alt="ENGEL AGENCY logo"
+                width="44"
+                height="44"
+                onerror="this.style.display='none'; this.nextElementSibling.style.display='inline-flex';"
+              />
+              <svg width="44" height="44" viewBox="0 0 44 44" fill="none" style="display:none;" aria-hidden="true"><rect width="44" height="44" rx="8" fill="#F329A7"/><path d="M14 16h16v4H18v4h10v4H18v4h12v4H14V16z" fill="#0D0F14"/></svg>
+            </span>
+            <span class="brand__text">
+              <span class="brand__name">ENGEL AGENCY</span>
+              <span class="brand__tag" data-i18n="brand.tagline">Assistance · Travel · Property</span>
+            </span>
+          </a>
+          <p class="footer-about" data-i18n="footer.about">Multi-service assistance, travel, property and mobility company focused on Kenya. Serving local and international customers with reliability and care.</p>
+          <div class="footer-social" style="margin-top: var(--sp-5);">
+            <a href="#" aria-label="Facebook"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg></a>
+            <a href="#" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg></a>
+            <a href="#" aria-label="LinkedIn"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6zM2 9h4v12H2z"/><circle cx="4" cy="4" r="2"/></svg></a>
+          </div>
+        </div>
+
+        <div class="footer-col">
+          <h4 data-i18n="footer.services">Services</h4>
+          <ul>
+            <li><a href="pages/airport-assistance.html" data-i18n="nav.airport">Airport Assistance</a></li>
+            <li><a href="pages/medical-assistance.html" data-i18n="nav.medical">Medical Assistance</a></li>
+            <li><a href="pages/property-assistance.html" data-i18n="nav.property">Home &amp; Property</a></li>
+            <li><a href="pages/car-rental.html" data-i18n="nav.car">Car Rental</a></li>
+            <li><a href="pages/parcel-delivery.html" data-i18n="nav.parcel">Parcel Delivery</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4 data-i18n="footer.travel">Travel</h4>
+          <ul>
+            <li><a href="pages/travel.html" data-i18n="nav.travel">Travel &amp; Tourism</a></li>
+            <li><a href="pages/kenya-experience.html" data-i18n="nav.kenyaExperience">The Kenya Experience</a></li>
+            <li><a href="pages/kenya-discovery-tour.html" data-i18n="nav.kenyaDiscovery">Kenya Discovery Tour</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4 data-i18n="footer.company">Company</h4>
+          <ul>
+            <li><a href="pages/about.html" data-i18n="nav.about">About</a></li>
+            <li><a href="pages/services.html" data-i18n="nav.services">Services</a></li>
+            <li><a href="pages/contact.html" data-i18n="nav.contact">Contact</a></li>
+            <li><a href="admin-demo/login.html">Admin Demo</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>© <span id="year"></span> ENGEL AGENCY. <span data-i18n="footer.rights">All rights reserved.</span></span>
+        <div class="footer-legal">
+          <a href="pages/privacy.html" data-i18n="footer.privacy">Privacy</a>
+          <a href="#" data-i18n="footer.terms">Terms</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <button class="back-to-top" aria-label="Back to top">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="12" y1="19" x2="12" y2="5"/><polyline points="5 12 12 5 19 12"/></svg>
+  </button>
+
+  <script src="assets/js/demo-storage.js"></script>
+  <script src="assets/js/language.js"></script>
+  <script src="assets/js/navigation.js"></script>
+  <script src="assets/js/interactions.js"></script>
+  <script src="assets/js/forms.js"></script>
+  <script src="assets/js/main.js"></script>
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    // Video autoplay nudge
+    var heroVideo = document.querySelector('.hero__media video');
+    if (heroVideo) {
+      heroVideo.play().catch(function () {});
+    }
+
+    // Reveal on scroll
+    if ('IntersectionObserver' in window) {
+      var reveals = document.querySelectorAll('.reveal');
+      var observer = new IntersectionObserver(function (entries) {
+        entries.forEach(function (entry) {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('is-visible');
+            observer.unobserve(entry.target);
+          }
+        });
+      }, { threshold: 0.12, rootMargin: '0px 0px -40px 0px' });
+      reveals.forEach(function (el) { observer.observe(el); });
+    } else {
+      document.querySelectorAll('.reveal').forEach(function (el) { el.classList.add('is-visible'); });
+    }
+  </script>
+</body>
+</html>
